@@ -32,6 +32,7 @@ Use this group when price, usage scale, or make-versus-buy effort determines the
 
 - [bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost](https://github.com/charetterat/bunny-cdn-vs-cloudflare-r2-and-s3-egress-cost) — Monthly delivery and egress cost comparisons across CDN and object-storage providers.
 - [uptimerobot-vs-uptime-kuma-self-hosted-cost](https://github.com/charetterat/uptimerobot-vs-uptime-kuma-self-hosted-cost) — Monthly cost model comparing UptimeRobot tiers with self-hosted Uptime Kuma for 20, 100, and 500 monitors.
+- [CometAPI vs OpenRouter & Direct APIs: Multi-Model LLM Pricing (2026)](https://github.com/charetterat/cometapi-vs-openrouter-api-pricing-2026) — Unified $/1M token comparison across Sonnet 5.6, Opus 5.6, and GPT-6.3 Astra.
 - [systeme-io-vs-self-hosted-funnel-cost](https://github.com/charetterat/systeme-io-vs-self-hosted-funnel-cost) — Hosted funnel pricing compared with Mautic, Listmonk, Ghost, and WordPress stacks.
 - [ai-agent-automation-pricing-guide](https://github.com/charetterat/ai-agent-automation-pricing-guide) — Hosted multi-model workspaces and AI voice studios compared with separate subscriptions and self-hosted stacks.
 - [ai-search-visibility-seo-stack](https://github.com/charetterat/ai-search-visibility-seo-stack) — Managed answer-engine visibility tools compared with open-source crawler workflows.
